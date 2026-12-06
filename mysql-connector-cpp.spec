@@ -5,7 +5,7 @@
 Summary:	A MySQL database connector for C++
 Name:		mysql-connector-c++
 Version:	1.1.11
-Release:	3
+Release:	4
 Group:		System/Libraries
 License:	GPLv2
 Url:		https://dev.mysql.com/downloads/connector/cpp/
